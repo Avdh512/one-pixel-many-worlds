@@ -1,0 +1,537 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Avdh512 — One Pixel. Many Worlds.</title>
+  <meta name="description" content="Avdhesh Kumar Sharma (Avdh512) builds small, strange, playable worlds in the browser — One Neuron, Drosophila, four games and a table of local-first tools. Play the 40-second pixel-art trailer or walk through the worlds.">
+  <meta name="theme-color" content="#0b1020">
+  <meta property="og:type" content="website">
+<meta property="og:url" content="https://avdh512.github.io/one-pixel-many-worlds/">
+  <meta property="og:title" content="Avdh512 — One Pixel. Many Worlds.">
+  <meta property="og:description" content="Neural villagers, fruit-fly labs, paper slingshots and a pen that redraws your photos. A pixel-art portfolio and a 40-second trailer, drawn and scored in code.">
+  <meta property="og:image" content="https://avdh512.github.io/one-pixel-many-worlds/assets/img/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Avdh512 — One Pixel. Many Worlds.">
+  <meta name="twitter:description" content="A pixel-art portfolio and a 40-second trailer, drawn and scored in code.">
+  <meta name="twitter:image" content="https://avdh512.github.io/one-pixel-many-worlds/assets/img/og-cover.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script defer src="assets/js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Avdh512 — back to top">
+        <svg class="brand-pixel" viewBox="0 0 13 11" aria-hidden="true" shape-rendering="crispEdges">
+          <rect x="3" y="0" width="7" height="1" fill="#0b1020"/><rect x="2" y="1" width="1" height="1" fill="#0b1020"/><rect x="10" y="1" width="1" height="1" fill="#0b1020"/><rect x="1" y="2" width="1" height="2" fill="#0b1020"/><rect x="11" y="2" width="1" height="2" fill="#0b1020"/><rect x="0" y="4" width="1" height="5" fill="#0b1020"/><rect x="12" y="4" width="1" height="5" fill="#0b1020"/><rect x="1" y="9" width="1" height="1" fill="#0b1020"/><rect x="11" y="9" width="1" height="1" fill="#0b1020"/><rect x="2" y="10" width="9" height="1" fill="#0b1020"/>
+          <rect x="3" y="1" width="7" height="1" fill="#f7e04b"/><rect x="2" y="2" width="9" height="1" fill="#f7e04b"/><rect x="2" y="3" width="9" height="1" fill="#f7e04b"/><rect x="1" y="4" width="11" height="5" fill="#f7e04b"/><rect x="2" y="9" width="9" height="1" fill="#f7e04b"/>
+          <rect x="3" y="2" width="2" height="1" fill="#fffaf0"/><rect x="3" y="3" width="1" height="1" fill="#fffaf0"/>
+          <rect x="3" y="5" width="2" height="2" fill="#0b1020"/><rect x="8" y="5" width="2" height="2" fill="#0b1020"/>
+          <rect x="5" y="8" width="3" height="1" fill="#c8372d"/>
+        </svg>
+        <span class="brand-name">AVDH512</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a class="nav-link" href="#worlds">WORLDS</a>
+        <a class="nav-link" href="#work">MORE</a>
+        <a class="nav-link" href="#trailer">TRAILER</a>
+        <a class="nav-github" href="https://github.com/Avdh512" target="_blank" rel="noopener">GITHUB <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============================================================ HERO -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="pixel-dot" aria-hidden="true"></span> AVDHESH KUMAR SHARMA <span class="sep">/</span> AVDH512</p>
+          <h1 class="hero-title" id="hero-title"><span class="title-line">ONE PIXEL.</span><span class="title-line hl">MANY WORLDS.</span></h1>
+          <p class="hero-lead">I build small, strange, playable worlds in the browser — neural villagers, fruit-fly labs, paper slingshots, a pen that redraws your photos, a garden that grows as you type. This is the 40-second tour. Scroll to walk through it yourself.</p>
+          <div class="hero-cta">
+            <button class="btn btn-primary" type="button" data-open-trailer><span class="btn-play" aria-hidden="true">▶</span> PLAY THE 40S TRAILER</button>
+            <a class="btn btn-ghost" href="#worlds">WALK THE WORLDS <span aria-hidden="true">↓</span></a>
+          </div>
+          <p class="hero-note">PIXEL ART DRAWN IN CODE · CHIPTUNE SCORE · 1920×1080</p>
+          <ul class="role-chips" aria-label="Roles">
+            <li>AI SOFTWARE DEVELOPER</li>
+            <li>CYBERSECURITY VAPT</li>
+            <li>REVERSE ENGINEERING</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <div class="crt" role="group" aria-label="Live preview of projects from the trailer">
+            <div class="crt-top">
+              <span class="crt-lights" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="crt-name">AVDH512.EXE</span>
+              <span class="crt-status">● ONLINE</span>
+            </div>
+            <div class="crt-screen" id="hero-screen" data-accent="#ffb347">
+              <figure class="hero-slide is-active" data-slide="0" data-accent="#ffb347">
+                <img src="assets/img/neuron-game.jpg" alt="One Neuron gameplay: villagers gathered around a campfire in a rainy night valley" width="1280" height="720" fetchpriority="high" decoding="async">
+                <figcaption><span class="slide-kicker">01 / ONE NEURON</span><strong>SIX VILLAGERS. ONE NEURON EACH.</strong></figcaption>
+              </figure>
+              <figure class="hero-slide" data-slide="1" data-accent="#ffe07a">
+                <img src="assets/img/fly-football.jpg" alt="Fly Football: twelve flies a side on a floodlit pitch with live telemetry panels" width="1280" height="720" loading="lazy" decoding="async">
+                <figcaption><span class="slide-kicker">02 / DROSOPHILA</span><strong>EIGHT EXPERIMENTS. ONE LAB.</strong></figcaption>
+              </figure>
+              <figure class="hero-slide" data-slide="2" data-accent="#e7b83e">
+                <img src="assets/img/aftermiles.jpg" alt="AFTERMILES: a blue pickup truck on a long road north at dusk" width="1280" height="720" loading="lazy" decoding="async">
+                <figcaption><span class="slide-kicker">03 / FOUR GAMES</span><strong>ONE ROAD. ONE DEAD PICKUP.</strong></figcaption>
+              </figure>
+              <figure class="hero-slide" data-slide="3" data-accent="#f7e04b">
+                <img src="assets/img/kiseki.jpg" alt="KISEKI trace atelier: a pen drawing a botanical plate stroke by stroke on rice paper" width="1280" height="720" loading="lazy" decoding="async">
+                <figcaption><span class="slide-kicker">04 / THE ATELIER</span><strong>IMAGE → LINE, DRAWN IN FRONT OF YOU.</strong></figcaption>
+              </figure>
+              <button class="crt-playbtn" type="button" data-open-trailer aria-label="Play the 40-second trailer"><span aria-hidden="true">▶</span></button>
+            </div>
+            <div class="crt-controls" role="group" aria-label="Preview channels">
+              <button class="channel is-active" type="button" data-channel="0" aria-pressed="true"><span>01</span> NEURON</button>
+              <button class="channel" type="button" data-channel="1" aria-pressed="false"><span>02</span> FLIES</button>
+              <button class="channel" type="button" data-channel="2" aria-pressed="false"><span>03</span> GAMES</button>
+              <button class="channel" type="button" data-channel="3" aria-pressed="false"><span>04</span> ATELIER</button>
+              <span class="crt-runtime">0:40</span>
+            </div>
+          </div>
+          <svg class="hero-pixel pixel-hero" viewBox="0 0 13 11" aria-hidden="true" shape-rendering="crispEdges">
+            <rect x="3" y="0" width="7" height="1" fill="#0b1020"/><rect x="2" y="1" width="1" height="1" fill="#0b1020"/><rect x="10" y="1" width="1" height="1" fill="#0b1020"/><rect x="1" y="2" width="1" height="2" fill="#0b1020"/><rect x="11" y="2" width="1" height="2" fill="#0b1020"/><rect x="0" y="4" width="1" height="5" fill="#0b1020"/><rect x="12" y="4" width="1" height="5" fill="#0b1020"/><rect x="1" y="9" width="1" height="1" fill="#0b1020"/><rect x="11" y="9" width="1" height="1" fill="#0b1020"/><rect x="2" y="10" width="9" height="1" fill="#0b1020"/>
+            <rect x="3" y="1" width="7" height="1" fill="#f7e04b"/><rect x="2" y="2" width="9" height="1" fill="#f7e04b"/><rect x="2" y="3" width="9" height="1" fill="#f7e04b"/><rect x="1" y="4" width="11" height="5" fill="#f7e04b"/><rect x="2" y="9" width="9" height="1" fill="#f7e04b"/>
+            <rect x="3" y="2" width="2" height="1" fill="#fffaf0"/><rect x="3" y="3" width="1" height="1" fill="#fffaf0"/>
+            <g class="hero-eyes"><rect x="3" y="5" width="2" height="2" fill="#0b1020"/><rect x="8" y="5" width="2" height="2" fill="#0b1020"/></g>
+            <rect x="5" y="8" width="3" height="1" fill="#c8372d"/>
+          </svg>
+          <p class="crt-caption"><span class="blink" aria-hidden="true">▮</span> LIVE FROM THE TRAILER — <button class="text-link" type="button" data-open-trailer>PRESS PLAY</button> FOR THE WHOLE THING</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ticker -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <div class="ticker-group">
+          <span>ONE NEURON</span><i>✦</i><span>DROSOPHILA</span><i>✦</i><span>FOUR GAMES</span><i>✦</i><span>KISEKI</span><i>✦</i><span>TULIP TYPER</span><i>✦</i><span>NEUROFONT</span><i>✦</i><span>PIKASKETBOOK</span><i>✦</i><span>CHALLENGES</span><i>✦</i>
+        </div>
+        <div class="ticker-group">
+          <span>ONE NEURON</span><i>✦</i><span>DROSOPHILA</span><i>✦</i><span>FOUR GAMES</span><i>✦</i><span>KISEKI</span><i>✦</i><span>TULIP TYPER</span><i>✦</i><span>NEUROFONT</span><i>✦</i><span>PIKASKETBOOK</span><i>✦</i><span>CHALLENGES</span><i>✦</i>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============================================================ WORLDS -->
+    <section class="worlds" id="worlds" aria-labelledby="worlds-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">THE TOUR <span class="sep">/</span> SCROLL TO DRIVE</p>
+          <h2 class="section-title" id="worlds-title">FOUR WORLDS. <span class="hl-yellow">ONE PIXEL.</span></h2>
+          <p class="section-lead">The pixel stays anchored while the world changes beside it. Every panel below is real work — playable builds, open source, and the odd experiment that got out of hand.</p>
+        </header>
+
+        <div class="worlds-grid">
+          <div class="stage-col" role="group" aria-label="Pixel stage">
+            <div class="stage-sticky">
+              <div class="pixel-stage" id="pixel-stage" data-world="neuron">
+                <canvas id="world-canvas" width="300" height="420" role="img" aria-label="Pixel art scene for One Neuron: a small yellow pixel hero warming itself by a campfire in a night valley"></canvas>
+                <div class="stage-top">
+                  <span class="stage-badge" id="stage-badge">01 / ONE NEURON</span>
+                  <span class="stage-dots" id="stage-dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></span>
+                </div>
+                <div class="stage-bottom">
+                  <span class="stage-caption" id="stage-caption">SIX VILLAGERS. ONE NEURON EACH.</span>
+                  <button class="stage-next" id="stage-next" type="button">NEXT <span aria-hidden="true">→</span></button>
+                </div>
+              </div>
+              <p class="stage-foot"><span class="blink" aria-hidden="true">▮</span> THE PIXEL STAYS. THE WORLD CHANGES.</p>
+            </div>
+          </div>
+
+          <div class="chapters">
+
+            <!-- 01 ONE NEURON -->
+            <article class="chapter" id="ch-neuron" data-world="neuron" data-badge="01 / ONE NEURON" data-caption="SIX VILLAGERS. ONE NEURON EACH." data-label="One Neuron">
+              <header class="chapter-head" data-reveal>
+                <span class="chapter-index" aria-hidden="true">01</span>
+                <div>
+                  <h3 class="chapter-title">ONE NEURON</h3>
+                  <p class="chapter-kicker">A fake god with a miracle budget.</p>
+                </div>
+              </header>
+              <p class="chapter-lead">Six villagers, each with one artificial neuron whose output is their faith in you. You can't lift a log — they can. Keep the fire alive for twelve nights while reading the mind of everyone who believes in you.</p>
+              <div class="chip-row"><span class="chip">VANILLA JS</span><span class="chip">CANVAS 2D</span><span class="chip">ZERO DEPENDENCIES</span><span class="chip">53 SELF-CHECKS</span><span class="chip">MIT</span></div>
+
+              <article class="project project-feature" data-reveal>
+                <a class="project-media" href="https://avdh512.github.io/one-neuron/" target="_blank" rel="noopener" aria-label="Play One Neuron: Six Embers in a new tab">
+                  <img src="assets/img/neuron-game.jpg" alt="One Neuron: Six Embers — a rainy night in the valley with six villagers gathered around the campfire" width="1280" height="720" loading="lazy" decoding="async">
+                  <span class="badge">PLAYABLE · SIX EMBERS</span>
+                </a>
+                <div class="project-body">
+                  <h4 class="project-title">ONE NEURON</h4>
+                  <p>A campfire, twelve nights, seven acts and weather. Every villager learns from what they witness, so too much belief creates zealots who pray instead of carrying wood. A 400-run study found the adaptive “read the band” policy keeps the fire alive 55% of the time.</p>
+                  <ul class="fact-list">
+                    <li><b>6</b> villagers · 1 neuron each</li>
+                    <li><b>53</b> tests passing</li>
+                    <li><b>55%</b> win rate, adaptive policy (400 runs)</li>
+                  </ul>
+                  <div class="link-row">
+                    <a class="link-btn link-primary" href="https://avdh512.github.io/one-neuron/" target="_blank" rel="noopener">PLAY SIX EMBERS <span aria-hidden="true">↗</span></a>
+                    <a class="link-btn" href="https://github.com/Avdh512/one-neuron" target="_blank" rel="noopener">SOURCE <span aria-hidden="true">↗</span></a>
+                    <a class="link-btn" href="https://avdh512.github.io/one-neuron/research/" target="_blank" rel="noopener">RESEARCH <span aria-hidden="true">↗</span></a>
+                    <a class="link-btn" href="https://avdh512.github.io/one-neuron/trailer/" target="_blank" rel="noopener">48S TRAILER <span aria-hidden="true">↗</span></a>
+                  </div>
+                </div>
+              </article>
+              <blockquote class="pull" data-reveal>“Faith is the output of a sigmoid you cannot see.”</blockquote>
+            </article>
+
+            <!-- 02 DROSOPHILA -->
+            <article class="chapter" id="ch-flies" data-world="flies" data-badge="02 / DROSOPHILA" data-caption="EIGHT EXPERIMENTS. ONE LAB." data-label="Drosophila">
+              <header class="chapter-head" data-reveal>
+                <span class="chapter-index" aria-hidden="true">02</span>
+                <div>
+                  <h3 class="chapter-title">DROSOPHILA</h3>
+                  <p class="chapter-kicker">Eight experiments. One lab. Real connectome data underneath.</p>
+                </div>
+              </header>
+              <p class="chapter-lead">One fly learns algebra. Four race four RL algorithms against a spider. Another hunts in a kitchen, one paints, a colony forages and builds, and twelve play football. Everything runs in the browser with no build step and no backend.</p>
+              <div class="chip-row"><span class="chip">THREE.JS</span><span class="chip">CANVAS</span><span class="chip">REINFORCEMENT LEARNING</span><span class="chip">MALECNS DATA</span><span class="chip">MIT</span></div>
+
+              <article class="project project-feature" data-reveal>
+                <a class="project-media" href="https://avdh512.github.io/drosophila/fly-lab/projects/fly-algebra/" target="_blank" rel="noopener" aria-label="Play FlyAlgebra in a new tab">
+                  <img src="assets/img/fly-algebra.jpg" alt="FlyAlgebra: a fruit fly at a desk solving linear equations beside a live parabola and reward curve" width="1280" height="720" loading="lazy" decoding="async">
+                  <span class="badge">PLAYABLE · A FLY LEARNS MATH</span>
+                </a>
+                <div class="project-body">
+                  <h4 class="project-title">FLYALGEBRA</h4>
+                  <p>A fruit fly sits at a desk and works through linear equations → systems → quadratics, then derivatives, integrals, trigonometry and real NCERT problems — by trial and error, with a notebook, a live reward curve and a brain card built from real MaleCNS soma positions.</p>
+                  <ul class="fact-list">
+                    <li><b>9</b> topics, from linear equations to NCERT problems</li>
+                    <li><b>720</b>-neuron / 19,512-synapse circuit in the browser</li>
+                    <li><b>166,606</b> neurons in the MaleCNS v1.0 dataset</li>
+                  </ul>
+                  <div class="link-row">
+                    <a class="link-btn link-primary" href="https://avdh512.github.io/drosophila/fly-lab/projects/fly-algebra/" target="_blank" rel="noopener">PLAY FLYALGEBRA <span aria-hidden="true">↗</span></a>
+                    <a class="link-btn" href="https://avdh512.github.io/drosophila/" target="_blank" rel="noopener">OPEN THE LAB HUB <span aria-hidden="true">↗</span></a>
+                    <a class="link-btn" href="https://github.com/Avdh512/drosophila" target="_blank" rel="noopener">SOURCE <span aria-hidden="true">↗</span></a>
+                  </div>
+                </div>
+              </article>
+
+              <div class="project-grid">
+                <article class="project project-compact" data-reveal>
+                  <a class="project-media" href="https://avdh512.github.io/drosophila/flycademy/" target="_blank" rel="noopener" aria-label="Watch Flycademy in a new tab">
+                    <img src="assets/img/flycademy.jpg" alt="Flycademy: four tray arenas with cartoon flies learning to catch a spider" width="1280" height="720" loading="lazy" decoding="async">
+                    <span class="badge">WATCH · 4 LEARNERS</span>
+                  </a>
+                  <div class="project-body">
+                    <h4 class="project-title">FLYCADEMY</h4>
+                    <p>Four cartoon flies, four learning algorithms, one spider that can escape. First to three catches takes the match.</p>
+                    <div class="chip-row"><span class="chip">4 ALGORITHMS</span><span class="chip">1 SPIDER</span></div>
+                    <div class="link-row"><a class="link-btn" href="https://avdh512.github.io/drosophila/flycademy/" target="_blank" rel="noopener">WATCH <span aria-hidden="true">↗</span></a><a class="link-btn" href="https://github.com/Avdh512/drosophila/tree/main/flycademy" target="_blank" rel="noopener">SOURCE <span aria-hidden="true">↗</span></a></div>
+                  </div>
+                </article>
+                <article class="project project-compact" data-reveal>
+                  <a class="project-media" href="https://avdh512.github.io/drosophila/flyfootball/" target="_blank" rel="noopener" aria-label="Watch Fly Football in a new tab">
+                    <img src="assets/img/fly-football.jpg" alt="Fly Football: a floodlit fly-scale stadium with two teams of twelve and a live telemetry sidebar" width="1280" height="720" loading="lazy" decoding="async">
+                    <span class="badge">WATCH · 12 V 12</span>
+                  </a>
+                  <div class="project-body">
+                    <h4 class="project-title">FLY FOOTBALL</h4>
+                    <p>Twelve six-leg flies per side play 12v12 football, learned by MAPPO self-play with Elo, seasons, replays and a live connectome map.</p>
+                    <div class="chip-row"><span class="chip">MAPPO + SELF-PLAY</span><span class="chip">6 LEGS EACH</span></div>
+                    <div class="link-row"><a class="link-btn" href="https://avdh512.github.io/drosophila/flyfootball/" target="_blank" rel="noopener">WATCH <span aria-hidden="true">↗</span></a><a class="link-btn" href="https://github.com/Avdh512/drosophila/tree/main/flyfootball" target="_blank" rel="noopener">SOURCE <span aria-hidden="true">↗</span></a></div>
+                  </div>
+                </article>
+                <article class="project project-compact" data-reveal>
+                  <a class="project-media" href="https://avdh512.github.io/drosophila/flycolony/" target="_blank" rel="noopener" aria-label="Watch Flycolony in a new tab">
+                    <img src="assets/img/fly-colony.jpg" alt="Flycolony: a cutaway orchard where colonies forage, farm and build, with a data dashboard" width="1280" height="720" loading="lazy" decoding="async">
+                    <span class="badge">WATCH · COLONY SIM</span>
+                  </a>
+                  <div class="project-body">
+                    <h4 class="project-title">FLYCOLONY</h4>
+                    <p>A cutaway orchard where a colony learns to forage, farm, build, nurse a brood and meet a rival colony. Multi-agent PPO + PBT, nothing scripted.</p>
+                    <div class="chip-row"><span class="chip">PPO + PBT</span><span class="chip">TECH TREE</span></div>
+                    <div class="link-row"><a class="link-btn" href="https://avdh512.github.io/drosophila/flycolony/" target="_blank" rel="noopener">WATCH <span aria-hidden="true">↗</span></a><a class="link-btn" href="https://github.com/Avdh512/drosophila/tree/main/flycolony" target="_blank" rel="noopener">SOURCE <span aria-hidden="true">↗</span></a></div>
+                  </div>
+                </article>
+                <article class="project project-compact project-more" data-reveal>
+                  <div class="project-body">
+                    <p class="mini-kicker">THE OTHER FOUR</p>
+                    <h4 class="project-title">THE WHOLE LAB</h4>
+                    <p>Fly Learn to Fly, Flymaze, Flymusic and Flypaint round out the eight experiments — a kitchen hunt, an escape tower, a ukelele band and a painting classroom.</p>
+                    <div class="link-row"><a class="link-btn link-primary" href="https://avdh512.github.io/drosophila/" target="_blank" rel="noopener">OPEN THE LAB <span aria-hidden="true">↗</span></a></div>
+                  </div>
+                </article>
+              </div>
+              <p class="note-box"><b>Honest scope:</b> the live trainers don’t run the full 166,606-neuron connectome. They use a real 720-neuron / 19,512-synapse MaleCNS subgraph with a trained readout; the larger dataset is visualised. The README spells out exactly what runs where.</p>
+            </article>
+
+            <!-- 03 FOUR GAMES -->
+            <article class="chapter" id="ch-games" data-world="games" data-badge="03 / FOUR GAMES" data-caption="FOUR GAMES. ONE SHELF." data-label="Four Games">
+              <header class="chapter-head" data-reveal>
+                <span class="chapter-index" aria-hidden="true">03</span>
+                <div>
+                  <h3 class="chapter-title">FOUR GAMES</h3>
+                  <p class="chapter-kicker">One shelf. Three in the browser, one in Unity.</p>
+                </div>
+              </header>
+              <p class="chapter-lead">A paper-and-ink physics slingshot with a real trajectory preview, a rainy road trip in Three.js, a Godot arena lit by one crystal, and a quiet narrative game about a dog in 1914. Four finished things, each in its own folder.</p>
+              <div class="chip-row"><span class="chip">MATTER.JS</span><span class="chip">THREE.JS</span><span class="chip">GODOT 4.7</span><span class="chip">UNITY 6</span><span class="chip">MIT</span></div>
+
+              <div class="project-grid">
+                <article class="project project-compact" data-reveal>
+                  <a class="project-media" href="https://furious-feathers-avdh.surge.sh/" target="_blank" rel="noopener" aria-label="Play Furious Feathers in a new browser tab">
+                    <img src="assets/img/furious-feathers.jpg" alt="Furious Feathers: a paper-ink slingshot firing a black ball at a tower of wooden blocks, with a dotted trajectory" width="1280" height="720" loading="lazy" decoding="async">
+                    <span class="badge">PLAYABLE · BROWSER</span>
+                  </a>
+                  <div class="project-body">
+                    <h4 class="project-title">FURIOUS FEATHERS</h4>
+                    <p>Pull the ball back, read the dotted arc — the actual trajectory, not a hint — and let physics take the tower apart. Thirty levels, five birds with different powers, TNT chains and real stress readouts.</p>
+                    <ul class="fact-list"><li><b>30</b> levels · <b>5</b> birds · Matter.js</li></ul>
+                    <div class="link-row"><a class="link-btn link-primary" href="https://furious-feathers-avdh.surge.sh/" target="_blank" rel="noopener">PLAY <span aria-hidden="true">↗</span></a><a class="link-btn" href="https://github.com/Avdh512/games/tree/main/furious-feathers" target="_blank" rel="noopener">SOURCE <span aria-hidden="true">↗</span></a></div>
+                  </div>
+                </article>
+
+                <article class="project project-compact" data-reveal>
+                  <a class="project-media" href="https://aftermiles-avdh.surge.sh/" target="_blank" rel="noopener" aria-label="Play AFTERMILES in a new browser tab">
+                    <img src="assets/img/aftermiles.jpg" alt="AFTERMILES: a blue pickup truck heading north on a long road past pine trees at dusk" width="1280" height="720" loading="lazy" decoding="async">
+                    <span class="badge">PLAYABLE · BROWSER</span>
+                  </a>
+                  <div class="project-body">
+                    <h4 class="project-title">AFTERMILES</h4>
+                    <p>The pickup is dead. Carry the battery and fuel back, start the engine and drive north through rain and night, with first-person and third-person cameras, a map, a field log and ten original radio tracks.</p>
+                    <ul class="fact-list"><li>Three.js + Vite · original score</li></ul>
+                    <div class="link-row"><a class="link-btn link-primary" href="https://aftermiles-avdh.surge.sh/" target="_blank" rel="noopener">PLAY <span aria-hidden="true">↗</span></a><a class="link-btn" href="https://github.com/Avdh512/games/tree/main/aftermiles" target="_blank" rel="noopener">SOURCE <span aria-hidden="true">↗</span></a></div>
+                  </div>
+                </article>
+
+                <article class="project project-compact" data-reveal>
+                  <a class="project-media" href="https://stonehold-avdh.surge.sh/" target="_blank" rel="noopener" aria-label="Play STONEHOLD in a new browser tab">
+                    <img src="assets/img/stonehold.jpg" alt="STONEHOLD: a shotgun seen from first person in a stone arena lit by a crystal and braziers" width="1280" height="720" loading="lazy" decoding="async">
+                    <span class="badge">PLAYABLE · BROWSER</span>
+                  </a>
+                  <div class="project-body">
+                    <h4 class="project-title">STONEHOLD</h4>
+                    <p>A carved stone arena lit by a crystal and four dying braziers. Hold the line against grunts, runners, brutes and casters with a pump shotgun and Jolt rigid-body debris. The waves never stop.</p>
+                    <ul class="fact-list"><li>Godot 4.7 · Jolt Physics · endless waves</li></ul>
+                    <div class="link-row"><a class="link-btn link-primary" href="https://stonehold-avdh.surge.sh/" target="_blank" rel="noopener">PLAY <span aria-hidden="true">↗</span></a><a class="link-btn" href="https://github.com/Avdh512/games/tree/main/stonehold" target="_blank" rel="noopener">SOURCE <span aria-hidden="true">↗</span></a></div>
+                  </div>
+                </article>
+
+                <article class="project project-compact" data-reveal>
+                  <a class="project-media" href="https://github.com/Avdh512/games/tree/main/good-boy" target="_blank" rel="noopener" aria-label="Open the Good Boy source folder on GitHub">
+                    <img src="assets/img/good-boy.jpg" alt="Good Boy: Biscuit the white dog standing in a sunlit village square in Saint-Aulne, 1914" width="1280" height="720" loading="lazy" decoding="async">
+                    <span class="badge">UNITY 6 · SOURCE</span>
+                  </a>
+                  <div class="project-body">
+                    <h4 class="project-title">GOOD BOY</h4>
+                    <p>Saint-Aulne, August 1914. You are Biscuit. Move, sniff, bark, jump and nuzzle. Five verbs, no combat, no timers, no scores — just the next day. A quiet story the browser can’t hold, so it lives as a Unity 6 project.</p>
+                    <ul class="fact-list"><li><b>5</b> verbs · 20–30 min · no fail state</li></ul>
+                    <div class="link-row"><a class="link-btn link-primary" href="https://github.com/Avdh512/games/tree/main/good-boy" target="_blank" rel="noopener">SOURCE + DEVLOG <span aria-hidden="true">↗</span></a><a class="link-btn" href="https://avdh512.github.io/games/" target="_blank" rel="noopener">THE SHELF <span aria-hidden="true">↗</span></a></div>
+                  </div>
+                </article>
+              </div>
+              <p class="note-box"><b>One shelf, four doors:</b> the <a href="https://avdh512.github.io/games/" target="_blank" rel="noopener">games index</a> links each build and its source folder. Good Boy is a Unity 6.6 source project with no WebGL build — the devlog and source are in the repo.</p>
+            </article>
+
+            <!-- 04 THE ATELIER -->
+            <article class="chapter" id="ch-atelier" data-world="atelier" data-badge="04 / THE ATELIER" data-caption="TYPE. DRAW. BLOOM. READ." data-label="The Atelier">
+              <header class="chapter-head" data-reveal>
+                <span class="chapter-index" aria-hidden="true">04</span>
+                <div>
+                  <h3 class="chapter-title">THE ATELIER</h3>
+                  <p class="chapter-kicker">Tools for drawing, typing, writing and reading.</p>
+                </div>
+              </header>
+              <p class="chapter-lead">The off-the-clock half: an image-to-line atelier for pen plotters, a typing game that grows a garden, a handwriting and readability studio, and a private sketchbook with a public reading room.</p>
+              <div class="chip-row"><span class="chip">VANILLA JS</span><span class="chip">REACT 19</span><span class="chip">TYPESCRIPT</span><span class="chip">FLASK</span><span class="chip">LOCAL-FIRST</span></div>
+
+              <div class="project-grid">
+                <article class="project project-compact" data-reveal>
+                  <a class="project-media" href="https://kiseki.surge.sh" target="_blank" rel="noopener" aria-label="Open KISEKI in a new browser tab">
+                    <img src="assets/img/kiseki.jpg" alt="KISEKI interface: a pen drawing a botanical flower on rice paper, with style controls and SVG export" width="1280" height="720" loading="lazy" decoding="async">
+                    <span class="badge">LIVE TOOL · 100% LOCAL</span>
+                  </a>
+                  <div class="project-body">
+                    <h4 class="project-title">KISEKI <span class="jp" lang="ja">軌跡</span></h4>
+                    <p>Drop in an image and watch a pen trace it stroke by stroke — edges, contours or stipple — on rice paper, sumi or indigo. Export SVG, 2× PNG or JSON. Images never leave the device.</p>
+                    <div class="chip-row"><span class="chip">EDGES · CONTOURS · STIPPLE</span><span class="chip">SVG / PNG / JSON</span></div>
+                    <div class="link-row"><a class="link-btn link-primary" href="https://kiseki.surge.sh" target="_blank" rel="noopener">OPEN THE ATELIER <span aria-hidden="true">↗</span></a><a class="link-btn" href="https://github.com/Avdh512/kiseki" target="_blank" rel="noopener">SOURCE <span aria-hidden="true">↗</span></a></div>
+                  </div>
+                </article>
+
+                <article class="project project-compact" data-reveal>
+                  <a class="project-media" href="https://avdh512.github.io/tulip-typer/" target="_blank" rel="noopener" aria-label="Play Tulip Typer in a new browser tab">
+                    <img src="assets/img/tulip.jpg" alt="Tulip Typer: orange flowers and green vines growing around the typed quote 'to plant a garden is to believe in tomorrow'" width="1280" height="720" loading="lazy" decoding="async">
+                    <span class="badge">PLAYABLE · ONE HTML FILE</span>
+                  </a>
+                  <div class="project-body">
+                    <h4 class="project-title">TULIP TYPER</h4>
+                    <p>Type the sentence and vines, leaves and tulips bloom around your words. Hit space, the garden clears, the next level begins — forever. Six bugs, twelve palettes, live WPM and accuracy.</p>
+                    <div class="chip-row"><span class="chip">INFINITE LEVELS</span><span class="chip">ZERO DEPENDENCIES</span></div>
+                    <div class="link-row"><a class="link-btn link-primary" href="https://avdh512.github.io/tulip-typer/" target="_blank" rel="noopener">PLAY <span aria-hidden="true">↗</span></a><a class="link-btn" href="https://github.com/Avdh512/tulip-typer" target="_blank" rel="noopener">SOURCE <span aria-hidden="true">↗</span></a></div>
+                  </div>
+                </article>
+
+                <article class="project project-compact" data-reveal>
+                  <a class="project-media" href="https://neurofont.surge.sh" target="_blank" rel="noopener" aria-label="Open NeuroFont in a new browser tab">
+                    <img src="assets/img/neurofont.jpg" alt="NeuroFont landing page: 'Type it. Hand it in.' above a handwriting preview on ruled paper" width="1280" height="720" loading="lazy" decoding="async">
+                    <span class="badge">LIVE TOOL · OPEN SOURCE</span>
+                  </a>
+                  <div class="project-body">
+                    <h4 class="project-title">NAAC-NEUROFONT</h4>
+                    <p>Type it, hand it in, then make it readable. Six open handwriting faces, A4/Letter pagination, PNG and multi-page PDF export — plus six readability formulas, contrast maths and a 10-point accessibility audit.</p>
+                    <div class="chip-row"><span class="chip">141 TESTS</span><span class="chip">11 OPEN FONTS</span><span class="chip">MIT</span></div>
+                    <div class="link-row"><a class="link-btn link-primary" href="https://neurofont.surge.sh" target="_blank" rel="noopener">OPEN THE APP <span aria-hidden="true">↗</span></a><a class="link-btn" href="https://github.com/Avdh512/NAAC-NeuroFont" target="_blank" rel="noopener">SOURCE <span aria-hidden="true">↗</span></a></div>
+                  </div>
+                </article>
+
+                <article class="project project-compact" data-reveal>
+                  <a class="project-media" href="https://avdh512.github.io/PikaSketchbook/" target="_blank" rel="noopener" aria-label="Open the PikaSketchbook public gallery in a new browser tab">
+                    <img src="assets/img/sketchbook.jpg" alt="PikaSketchbook public gallery: 'Drawings, stories, and the days they belong to' above a grid of sketch thumbnails" width="1280" height="720" loading="lazy" decoding="async">
+                    <span class="badge">LIVE GALLERY · REACT + FLASK</span>
+                  </a>
+                  <div class="project-body">
+                    <h4 class="project-title">PIKASKETCHBOOK</h4>
+                    <p>A private sketchbook with a public reading room: 33 drawings across 2025–2026, with journal entries, albums, tags, a calendar and a lightbox. Owner tools stay behind a password; visitors just read.</p>
+                    <div class="chip-row"><span class="chip">33 DRAWINGS</span><span class="chip">REACT 19 · FLASK · SQLITE</span></div>
+                    <div class="link-row"><a class="link-btn link-primary" href="https://avdh512.github.io/PikaSketchbook/" target="_blank" rel="noopener">OPEN GALLERY <span aria-hidden="true">↗</span></a><a class="link-btn" href="https://github.com/Avdh512/PikaSketchbook" target="_blank" rel="noopener">SOURCE <span aria-hidden="true">↗</span></a></div>
+                  </div>
+                </article>
+              </div>
+              <p class="note-box"><b>Local-first where it matters:</b> KISEKI processes images entirely in memory, Tulip Typer is one HTML file with zero dependencies, and PikaSketchbook’s public gallery is a static export that needs no API.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ TRAILER BAND -->
+    <section class="trailer-band" id="trailer" aria-labelledby="trailer-band-title">
+      <div class="container trailer-grid">
+        <button class="trailer-poster" type="button" data-open-trailer aria-label="Play the 40-second trailer">
+          <img src="assets/img/trailer-poster.jpg" alt="Title card from the trailer: FAKE PIKA. REAL WORLDS. on a yellow pixel-art background with the pixel hero" width="1280" height="720" loading="lazy" decoding="async">
+          <span class="poster-play" aria-hidden="true">▶</span>
+          <span class="poster-time">0:40</span>
+        </button>
+        <div class="trailer-copy" data-reveal>
+          <p class="eyebrow">THE TRAILER <span class="sep">/</span> 40 SECONDS</p>
+          <h2 class="section-title" id="trailer-band-title">ONE PIXEL. <span class="hl-yellow">FORTY SECONDS.</span></h2>
+          <p>Written, drawn and scored in code at 120 BPM: a terminal cold open, four pixel worlds beside real screenshots, a 16th-note rush, two seconds of silence, a big yellow chord — and the URL.</p>
+          <ul class="spec-list">
+            <li><span>FORMAT</span> 1920×1080 · 24 FPS</li>
+            <li><span>SOUND</span> chiptune score, generated in code</li>
+            <li><span>ART</span> 320×180 pixel stage + real project captures</li>
+            <li><span>EDIT</span> 40.0 s · 31 cuts, all on the beat grid</li>
+          </ul>
+          <div class="hero-cta">
+            <button class="btn btn-primary" type="button" data-open-trailer><span class="btn-play" aria-hidden="true">▶</span> WATCH THE TRAILER</button>
+            <a class="btn btn-ghost" href="assets/video/trailer.mp4" download>DOWNLOAD MP4 <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ MORE -->
+    <section class="extras" id="work" aria-labelledby="extras-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">MORE FROM THE STUDIO</p>
+          <h2 class="section-title" id="extras-title">THE REST OF <span class="hl-yellow">THE DRAWER.</span></h2>
+        </header>
+        <div class="extras-grid">
+          <article class="mini-card" data-reveal>
+            <a class="mini-media" href="https://avdh-challenges.surge.sh" target="_blank" rel="noopener" aria-label="Open Challenges live site">
+              <img src="assets/img/challenges.jpg" alt="Challenges site: a bold editorial page reading 'Challenges, hackathons &amp; CTFs.'" width="1280" height="720" loading="lazy" decoding="async">
+              <span class="badge">LAB NOTEBOOK</span>
+            </a>
+            <div class="mini-body">
+              <h3 class="mini-title">CHALLENGES</h3>
+              <p>Competitive AI, hackathons and CTFs, kept as a lab notebook: the code, plan, experiment log and the settled score. Two live entries so far — a Kaggle Pokémon TCG battle and a generalist gaming agent.</p>
+              <div class="link-row"><a class="link-btn" href="https://avdh-challenges.surge.sh" target="_blank" rel="noopener">LIVE SITE <span aria-hidden="true">↗</span></a><a class="link-btn" href="https://github.com/Avdh512/challenges" target="_blank" rel="noopener">SOURCE <span aria-hidden="true">↗</span></a></div>
+            </div>
+          </article>
+
+          <article class="mini-card" data-reveal>
+            <a class="mini-media mini-cover cover-class12" href="https://avdh512.github.io/Class_12_repository_ai/" target="_blank" rel="noopener" aria-label="Open Class XII AI notes live site">
+              <span class="cover-kicker">INTERACTIVE NOTES</span>
+              <span class="cover-big">XII</span>
+              <span class="cover-sub">CHAPTERS · SKILLS · ASSESSMENTS</span>
+            </a>
+            <div class="mini-body">
+              <h3 class="mini-title">CLASS XII AI</h3>
+              <p>Interactive chapter notes, employability skills and assessments — a live study site built as a public resource for the Class 12 AI course.</p>
+              <div class="link-row"><a class="link-btn" href="https://avdh512.github.io/Class_12_repository_ai/" target="_blank" rel="noopener">OPEN LIVE SITE <span aria-hidden="true">↗</span></a><a class="link-btn" href="https://github.com/Avdh512/Class_12_repository_ai" target="_blank" rel="noopener">SOURCE <span aria-hidden="true">↗</span></a></div>
+            </div>
+          </article>
+
+          <article class="mini-card" data-reveal>
+            <a class="mini-media mini-cover cover-archive" href="https://github.com/Avdh512/archive" target="_blank" rel="noopener" aria-label="Browse the archive repository on GitHub">
+              <span class="cover-kicker">ONE FOLDER EACH</span>
+              <span class="cover-big">ARCHIVE</span>
+              <span class="cover-sub">DSA · NOTES · ML · INTERNSHIP</span>
+            </a>
+            <div class="mini-body">
+              <h3 class="mini-title">THE ARCHIVE</h3>
+              <p>DSA practice, course notes and certificates, ML college projects and internship work — one folder each, with the full history kept.</p>
+              <div class="link-row"><a class="link-btn" href="https://github.com/Avdh512/archive" target="_blank" rel="noopener">BROWSE ARCHIVE <span aria-hidden="true">↗</span></a></div>
+            </div>
+          </article>
+        </div>
+        <p class="extras-foot" data-reveal>Everything else lives on GitHub → <a href="https://github.com/Avdh512?tab=repositories" target="_blank" rel="noopener">github.com/Avdh512</a></p>
+      </div>
+    </section>
+
+    <!-- ============================================================ OUTRO -->
+    <section class="outro" id="contact" aria-labelledby="outro-title">
+      <div class="container outro-inner" data-reveal>
+        <p class="outro-kicker">&gt; AVDH512 / GITHUB</p>
+        <h2 class="outro-title" id="outro-title">FAKE PIKA.<br><span>REAL WORLDS.</span></h2>
+        <p class="outro-lead"><strong>Avdhesh Kumar Sharma</strong> — AI software developer · cybersecurity VAPT · reverse engineering. Off the clock: sketchbooks, paper games, fruit flies, and a garden that grows.</p>
+        <div class="outro-cta">
+          <a class="btn btn-dark" href="https://github.com/Avdh512" target="_blank" rel="noopener">OPEN GITHUB.COM/AVDH512 <span aria-hidden="true">↗</span></a>
+          <button class="btn btn-outline-dark" type="button" data-open-trailer><span aria-hidden="true">▶</span> REPLAY THE TRAILER</button>
+        </div>
+        <p class="outro-meta">10 PUBLIC PROJECT REPOS · 4 GAMES · 8 FLY EXPERIMENTS · 1 PIXEL</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>© 2026 AVDHESH KUMAR SHARMA <span class="sep">/</span> STATIC HTML + CSS + JS <span class="sep">/</span> NO TRACKERS</p>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#top">TOP ↑</a>
+        <a href="#worlds">WORLDS</a>
+        <a href="#work">MORE</a>
+        <a href="https://github.com/Avdh512" target="_blank" rel="noopener">GITHUB ↗</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- ============================================================ TRAILER MODAL -->
+  <dialog class="trailer-modal" id="trailer-modal" aria-labelledby="trailer-modal-title">
+    <div class="modal-shell">
+      <div class="modal-top">
+        <span class="crt-lights" aria-hidden="true"><i></i><i></i><i></i></span>
+        <h2 class="modal-title" id="trailer-modal-title">ONE PIXEL. MANY WORLDS.</h2>
+        <button class="modal-close" type="button" data-close-trailer>ESC / CLOSE <span aria-hidden="true">✕</span></button>
+      </div>
+      <div class="modal-video-wrap">
+        <video id="trailer-video" controls playsinline preload="metadata" poster="assets/img/trailer-poster.jpg">
+          <source src="assets/video/trailer.mp4" type="video/mp4">
+          Your browser can’t play this embedded video. <a href="assets/video/trailer.mp4">Download the MP4</a> instead.
+        </video>
+      </div>
+      <div class="modal-foot">
+        <span>0:40 · 1920×1080 · 24 FPS · CHIPTUNE SCORE</span>
+        <a href="assets/video/trailer.mp4" download>DOWNLOAD MP4 <span aria-hidden="true">↓</span></a>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
