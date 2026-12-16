@@ -62,7 +62,7 @@ One yellow pixel. Four worlds. Thirty-one cuts on the beat.<br>
 
 - 🖥 **A CRT cover with four channels** — `AVDH512.EXE` cycles real project captures; click `01 NEURON`, `02 FLIES`, `03 GAMES`, `04 ATELIER` or press play for the trailer.
 - 🕹 **A sticky pixel stage** - a 320×420 canvas drawn at 12 fps. The yellow pixel hero stays anchored while the world changes beside it: **One Neuron → Drosophila → Six Games → The Atelier**.
-- 🃏 **Real work, real links** - every project card carries a real screenshot, facts mirrored from the project READMEs, and Play / Source / Research links. The One Neuron chapter adds Glimmer Isle, Evolution Lab and Deep Blue. The drawer holds AETHER, ML Lab XI and Challenges.
+- 🃏 **Real work, real links** - every project card carries a real screenshot, facts mirrored from the project READMEs, and Play / Source / Research links. The One Neuron chapter adds Glimmer Isle, Prototype 1, One Neuron 3D, Evolution Lab and Deep Blue. The drawer holds AETHER, ML Lab XI and Challenges.
 - 🌀 **Morph effect** - project and drawer thumbnails animate a CSS clip-path polygon on hover or keyboard focus with stepped pixel timing and a slight scale. The OPEN tag and hover lift stay. Reduced motion drops the clip-path and transitions.
 - 🎬 **The 40-second trailer** — pixel art at 320×180, 6 px cells, real project captures on a CRT, a chiptune score synthesised in code, and a bonus-reel modal that plays it in place.
 - 🟨 **The payoff** — a yellow `FAKE PIKA. REAL WORLDS.` card, landing postcards in the margins, a tulip growing beside the hero, and the URL button.
@@ -75,7 +75,7 @@ One yellow pixel. Four worlds. Thirty-one cuts on the beat.<br>
 
 | # | World | Stage | Projects on the card |
 |:-:|:--|:--|:--|
-| 01 | **One Neuron** | Night valley, campfire, six villagers, ember orb + fuel gauge | Six Embers, Glimmer Isle, Evolution Lab, Deep Blue, source, research, 48 s trailer |
+| 01 | **One Neuron** | Night valley, campfire, six villagers, ember orb + fuel gauge | Six Embers, Prototype 1, One Neuron 3D, Glimmer Isle, Evolution Lab, Deep Blue, source, research, 48 s trailer |
 | 02 | **Drosophila** | Periwinkle lab trays (Flycademy), pitch (Fly Football), orchard cutaway (Flycolony), notebook + parabola (FlyAlgebra) | Lab hub, FlyAlgebra, Flycademy, Fly Football, Flycolony, source |
 | 03 | **Six Games** | Paper slingshot, dusk road, stone arena + crystal, pastel hills + Biscuit | Mosslight, Sheepdog, STONEHOLD, AFTERMILES, Furious Feathers, Good Boy (Unity source) |
 | 04 | **The Atelier** | KISEKI ink lines, blooming tulips, NeuroFont paper + pencil, sketchbook postcards | Petalwire, KISEKI, Tulip Typer, NAAC-NeuroFont, PikaSketchbook |
@@ -213,7 +213,7 @@ Repo root = the site. `.nojekyll` is included.
 | Trailer modal | opens, plays 40 s / 1920×1080 (readyState 4), Esc closes, video pauses |
 | Chapters + stage | One Neuron, Drosophila, Six Games and The Atelier; stage badge reads "03 / SIX GAMES" and caption "SIX GAMES. ONE SHELF." on scroll |
 | Morph effect | hover/focus morphs thumbnail clip-path with `steps(5, end)` timing; under `prefers-reduced-motion: reduce` clip-path is `none` and transition is 1e-06s |
-| Images / links | 27/27 images load with alt + dimensions; 92 anchors; 0 duplicate IDs; 0 bad hashes; 0 missing `noopener`; **53/53 unique external URLs HTTP 200** (checked 16 Dec 2026) |
+| Images / links | 29/29 images load with alt + dimensions; 98 anchors; 0 duplicate IDs; 0 bad hashes; 0 missing `noopener`; **57/57 unique external URLs HTTP 200** (checked 16 Dec 2026) |
 | axe-core 4.10.2 (WCAG 2.0/2.1 A/AA + best-practice) | **0 violations** on desktop and mobile |
 | Horizontal overflow | 0 at 1440, 1024, 768, 390, 360, 320 px |
 | `file://` | works with embedded fonts and playing trailer, no console errors |
