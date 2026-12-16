@@ -61,8 +61,9 @@ One yellow pixel. Four worlds. Thirty-one cuts on the beat.<br>
 ## ✨ What is in the box
 
 - 🖥 **A CRT cover with four channels** — `AVDH512.EXE` cycles real project captures; click `01 NEURON`, `02 FLIES`, `03 GAMES`, `04 ATELIER` or press play for the trailer.
-- 🕹 **A sticky pixel stage** — a 320×420 canvas drawn at 12 fps. The yellow pixel hero stays anchored while the world changes beside it: **One Neuron → Drosophila → Four Games → The Atelier**.
-- 🃏 **Real work, real links** — every project card carries your own screenshot, facts mirrored from the project READMEs, and Play / Source / Research links. The extra projects wait in “the rest of the drawer” at the end.
+- 🕹 **A sticky pixel stage** - a 320×420 canvas drawn at 12 fps. The yellow pixel hero stays anchored while the world changes beside it: **One Neuron → Drosophila → Six Games → The Atelier**.
+- 🃏 **Real work, real links** - every project card carries a real screenshot, facts mirrored from the project READMEs, and Play / Source / Research links. The One Neuron chapter adds Glimmer Isle, Evolution Lab and Deep Blue. The drawer holds AETHER, ML Lab XI and Challenges.
+- 🌀 **Morph effect** - project and drawer thumbnails animate a CSS clip-path polygon on hover or keyboard focus with stepped pixel timing and a slight scale. The OPEN tag and hover lift stay. Reduced motion drops the clip-path and transitions.
 - 🎬 **The 40-second trailer** — pixel art at 320×180, 6 px cells, real project captures on a CRT, a chiptune score synthesised in code, and a bonus-reel modal that plays it in place.
 - 🟨 **The payoff** — a yellow `FAKE PIKA. REAL WORLDS.` card, landing postcards in the margins, a tulip growing beside the hero, and the URL button.
 - ♿ **Cared for** — responsive 320 → 1920 px, `prefers-reduced-motion`, keyboard focus, native `<dialog>`, embedded fonts and a `file://`-safe build.
@@ -74,10 +75,10 @@ One yellow pixel. Four worlds. Thirty-one cuts on the beat.<br>
 
 | # | World | Stage | Projects on the card |
 |:-:|:--|:--|:--|
-| 01 | **One Neuron** | Night valley, campfire, six villagers, ember orb + fuel gauge | Six Embers (play), source, research, 48 s trailer |
+| 01 | **One Neuron** | Night valley, campfire, six villagers, ember orb + fuel gauge | Six Embers, Glimmer Isle, Evolution Lab, Deep Blue, source, research, 48 s trailer |
 | 02 | **Drosophila** | Periwinkle lab trays (Flycademy), pitch (Fly Football), orchard cutaway (Flycolony), notebook + parabola (FlyAlgebra) | Lab hub, FlyAlgebra, Flycademy, Fly Football, Flycolony, source |
-| 03 | **Four Games** | Paper slingshot, dusk road, stone arena + crystal, pastel hills + Biscuit | Furious Feathers, AFTERMILES, STONEHOLD, Good Boy (Unity source) |
-| 04 | **The Atelier** | KISEKI ink lines, blooming tulips, NeuroFont paper + pencil, sketchbook postcards | KISEKI, Tulip Typer, NAAC-NeuroFont, PikaSketchbook |
+| 03 | **Six Games** | Paper slingshot, dusk road, stone arena + crystal, pastel hills + Biscuit | Mosslight, Sheepdog, STONEHOLD, AFTERMILES, Furious Feathers, Good Boy (Unity source) |
+| 04 | **The Atelier** | KISEKI ink lines, blooming tulips, NeuroFont paper + pencil, sketchbook postcards | Petalwire, KISEKI, Tulip Typer, NAAC-NeuroFont, PikaSketchbook |
 | ★ | **The payoff** | Yellow poster card, ticker spotlight, pixel hero, URL button | — |
 
 **The stage badge, caption, accent and mini-scene follow the scroll**; a `NEXT →` button jumps to the next chapter. <br>
@@ -127,12 +128,13 @@ The trailer is drawn and scored in code: Canvas 2D at 1920×1080, six-bit style 
 
 | Input | What it does |
 |:--|:--|
-| **Channel buttons** | Switch the CRT preview between One Neuron, Drosophila, Four Games and Atelier |
+| **Channel buttons** | Switch the CRT preview between One Neuron, Drosophila, Six Games and Atelier |
 | **Play button / Press play** | Open the trailer modal (native `<dialog>`); `Esc`, ✕ or backdrop closes and pauses |
 | **Scroll** | Moves the sticky pixel stage through the four worlds and updates badge, caption, accent and mini-scene |
 | **NEXT →** | Jumps to the next world chapter |
 | **Watch the trailer / trailer-band button** | Opens the same 40-second trailer modal; the band also links the MP4 download |
-| **MORE / the drawer** | The rest of the drawer — Challenges, Class XII AI and The Archive |
+| **MORE / the drawer** | The rest of the drawer - AETHER, ML Lab XI and Challenges |
+| **Project / drawer card hover** | Thumbnail clip-path morphs with stepped timing, the image scales up and the pixel shadow lifts |
 
 ---
 
@@ -169,7 +171,8 @@ flowchart LR
 - **Single static page** — `index.html` + `assets/css/style.css` + `assets/js/app.js`. No framework, no bundler, no npm install.
 - **Canvas stage** — a 320×420 canvas drawn at 12 fps (150×210 logical pixels, 2 px per cell) with procedural drawing; the hero is anchored at `(75, 146)` logical in every world. Each act's canvas redraws only when on screen and respects `prefers-reduced-motion`.
 - **Trailer** — rendered with a deterministic 960-frame Canvas 2D pipeline; every frame is drawn from primes/beats with no wall-clock time, then scored and muxed to MP4.
-- **Reduced motion** — auto-play in the CRT stops, stage draws one static frame, reveals show immediately, CSS animations are disabled.
+- **Morph effect** - `.project-media img` and `.mini-media > img` transition `clip-path` between two 8-point polygons with `steps(5, end)` timing and scale to 1.06 on hover or focus. The clip-path is set to `none` under reduced motion.
+- **Reduced motion** - auto-play in the CRT stops, stage draws one static frame, reveals show immediately, the hover morph is disabled and CSS animations are disabled.
 - **No-JS** — the hero cover, Collection and finale stay readable and the trailer remains a normal download link.
 
 ---
@@ -208,7 +211,9 @@ Repo root = the site. `.nojekyll` is included.
 | Hero channels | switch active slide + `aria-pressed` |
 | Stage tracking | all four worlds reached by scroll; mobile too |
 | Trailer modal | opens, plays 40 s / 1920×1080 (readyState 4), Esc closes, video pauses |
-| Images / links | all images load with alt + dimensions; 0 duplicate IDs; 0 bad hashes; 0 missing `noopener`; **36/36 external URLs HTTP 200** (checked 15 Dec 2026) |
+| Chapters + stage | One Neuron, Drosophila, Six Games and The Atelier; stage badge reads "03 / SIX GAMES" and caption "SIX GAMES. ONE SHELF." on scroll |
+| Morph effect | hover/focus morphs thumbnail clip-path with `steps(5, end)` timing; under `prefers-reduced-motion: reduce` clip-path is `none` and transition is 1e-06s |
+| Images / links | 27/27 images load with alt + dimensions; 92 anchors; 0 duplicate IDs; 0 bad hashes; 0 missing `noopener`; **53/53 unique external URLs HTTP 200** (checked 16 Dec 2026) |
 | axe-core 4.10.2 (WCAG 2.0/2.1 A/AA + best-practice) | **0 violations** on desktop and mobile |
 | Horizontal overflow | 0 at 1440, 1024, 768, 390, 360, 320 px |
 | `file://` | works with embedded fonts and playing trailer, no console errors |
@@ -231,8 +236,8 @@ Repo root = the site. `.nojekyll` is included.
 
 <br>
 
-**Project screenshots & facts** — Avdhesh's own repositories: One Neuron, Drosophila, Games, KISEKI, Tulip Typer, NAAC-NeuroFont, PikaSketchbook, Challenges, Class XII AI, Archive. Each keeps its own licence.
-<br><sub>Facts mirror the project READMEs read on 15 December 2026.</sub>
+**Project screenshots & facts** - Avdhesh's own repositories: One Neuron, Drosophila, Games, AETHER, Petalwire, ML Lab XI, KISEKI, Tulip Typer, NAAC-NeuroFont, PikaSketchbook, Challenges. Each keeps its own licence.
+<br><sub>Facts mirror the project READMEs read on 15-16 December 2026. Class XII AI and The Archive were removed on 16 Dec 2026 at Avdh's request.</sub>
 
 <br>
 
